@@ -29,3 +29,5 @@ User-agent: Bingbot
 Allow: /
 
 Sitemap: https://yeongdeungpoprinterrental.hp7.co.kr/sitemap.xml
+
+#DaumWebMasterTool:f869050696d0823da1d48bb2e41e78098ba7caa9a7707c9df9124b3af0c08cd4:+ycxTMckyLE/oPolAslP4Q==
